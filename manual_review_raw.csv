@@ -1,0 +1,11 @@
+customer_id,segment_name,recency,frequency,monetary,rfm_score,sessions_30d,ticket_count,return_rate,avg_discount,loyalty_tier,churn_next_60d
+CUST00005,Discount-Sensitive,38,4,2550.91,10,18,1.0,0.0,0.4425,Gold,0
+CUST00026,Others,72,3,3561.3900000000003,10,14,1.0,0.3333333333333333,0.16333333333333333,Not Enrolled,0
+CUST00032,Discount-Sensitive,33,3,1948.75,10,12,0.0,0.0,0.3666666666666667,Silver,0
+CUST00036,Discount-Sensitive,27,4,1737.33,10,0,1.0,0.25,0.365,Silver,1
+CUST00044,Discount-Sensitive,72,3,2724.09,10,6,1.0,0.0,0.38666666666666666,Not Enrolled,0
+CUST00052,Others,55,3,2807.14,10,7,1.0,0.3333333333333333,0.21,Silver,1
+CUST00066,Loyal Customers,320,5,4598.95,10,11,1.0,0.0,0.292,Not Enrolled,1
+CUST00090,Discount-Sensitive,80,4,1966.31,10,5,1.0,0.0,0.375,Platinum,0
+CUST00101,Loyal Customers,108,5,3514.87,10,2,2.0,0.0,0.274,Not Enrolled,1
+CUST00109,Loyal Customers,92,5,3837.05,10,1,0.0,0.0,0.332,Silver,0
